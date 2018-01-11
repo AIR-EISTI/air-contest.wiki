@@ -1,4 +1,4 @@
-@POST
+### @POST
 /api/exercice/
 ```
 {
@@ -14,20 +14,21 @@
     "results": []
 }
 ```
-@GET
-api/exercice/id
-api/exercice/id/inputFile
-api/exercice/id/outputFile
-api/exercice?search=a
-api/exercice?start=1
-api/exercice?limit=2
-api/exercice?group=1
+### @GET
+
+api/exercice/id  
+api/exercice/id/inputFile  
+api/exercice/id/outputFile  
+api/exercice?search=a  
+api/exercice?start=1  
+api/exercice?limit=2  
+api/exercice?group=1  
 api/exercice?search=a&start=1&limit=2&group=1
 
-@DELETE
+### @DELETE
 api/exercice/id
 
-@PUT
+### @PUT
 api/exercice
 ```
 {
