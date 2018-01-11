@@ -9,7 +9,7 @@ api/tag
 ```
 
 ### @GET
-api/tag
+api/tag  
 api/tag/id
 
 ### @DELETE
