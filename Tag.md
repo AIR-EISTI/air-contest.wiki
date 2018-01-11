@@ -2,9 +2,9 @@
 api/tag
 ```json
 {
-	"tag": "truc",
-	"color": "bleu",
-	"exercices": [12]
+    "tag": "truc",
+    "color": "bleu",
+    "exercices": [12]
 }
 ```
 
