@@ -1,5 +1,5 @@
 ### @POST
-```
+```json
 {
     "name": "Groupe 1",
     "description": "qsmoigdhsmo zoeig oidshj oihgzgf",
@@ -18,7 +18,7 @@ api/group/id
 
 ### @PUT
 api/group/id
-```
+```json
 {
         "title": "Exercice 2",
         "description": "qsmoigdhsmo zoeig oidshj oihgzgf",
