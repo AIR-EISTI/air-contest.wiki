@@ -1,6 +1,6 @@
 ### @POST
 /api/exercice/
-```
+```json
 {
     "title": "Exercice 2",
     "description": "qsmoigdhsmo zoeig oidshj oihgzgf",
@@ -30,7 +30,7 @@ api/exercice/id
 
 ### @PUT
 api/exercice
-```
+```json
 {
     "title": "Exercice 2",
     "description": "qsmoigdhsmo zoeig oidshj oihgzgf",
